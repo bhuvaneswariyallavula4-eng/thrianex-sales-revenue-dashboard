@@ -1,0 +1,29 @@
+
+Order ID,Order Date,Product,Category,Quantity,Unit Price,Region
+101,2026-01-05,Laptop,Electronics,2,45000,South
+102,2026-01-10,Mouse,Accessories,5,500,North
+103,2026-01-15,Keyboard,Accessories,3,1200,East
+104,2026-02-03,Mobile,Electronics,4,18000,West
+105,2026-02-12,Monitor,Electronics,2,12000,South
+106,2026-02-20,Mouse,Accessories,8,500,East
+107,2026-03-05,Laptop,Electronics,1,45000,North
+108,2026-03-14,Keyboard,Accessories,6,1200,West
+109,2026-03-22,Mobile,Electronics,3,18000,South
+110,2026-03-28,Monitor,Electronics,4,12000,East
+111,2026-04-04,Mouse,Accessories,10,500,West
+112,2026-04-15,Laptop,Electronics,2,45000,South
+113,2026-04-20,Laptop,Electronics,3,45000,South
+114,2026-04-25,Mobile,Electronics,5,18000,North
+115,2026-05-02,Monitor,Electronics,4,12000,East
+116,2026-05-08,Tablet,Electronics,3,25000,West
+117,2026-05-12,Laptop,Electronics,2,45000,East
+118,2026-05-18,Smart TV,Electronics,2,35000,South
+119,2026-05-22,Mobile,Electronics,6,18000,West
+120,2026-05-27,Monitor,Electronics,3,12000,North
+121,2026-06-03,Laptop,Electronics,4,45000,South
+122,2026-06-10,Tablet,Electronics,5,25000,East
+123,2026-04-22,Mouse,Accessories,8,500,North
+124,2026-05-05,Keyboard,Accessories,6,1200,West
+125,2026-05-15,Headphones,Accessories,4,2500,South
+126,2026-05-25,Mouse,Accessories,10,500,East
+127,2026-06-15,Keyboard,Accessories,7,1200,North
