@@ -60,13 +60,10 @@ An interactive dashboard that helps users explore sales data, track business KPI
 ## Dashboard Screenshots
 
 ### 1. Main Dashboard
-![Main Dashboard](screenshots/dashboard-main.png)
+![Main Dashboard](dashboard-main.png)
 
-### 2. Monthly Revenue and Product Performance
-![Monthly Revenue](screenshots/monthly-revenue-product.png)
+![Monthly Revenue](monthly-revenue-product.png)
 
-### 3. Regional and Category Performance
-![Regional Analysis](screenshots/regional-category.png)
+![Regional Analysis](regional-category.png)
 
-### 4. Business Insights and Data Download
-![Business Insights](screenshots/insights-data-download.png)
+![Business Insights](insights-data-download.png)
